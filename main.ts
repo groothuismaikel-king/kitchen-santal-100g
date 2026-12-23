@@ -15,7 +15,6 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // + 2.0 + 2.0 + 1.5 + 1.3 + 1.0 + 0.7 = 100.0g exactly, concentrate
 // 17.0g = 17%. The text below is 922 characters (923 with the trailing
 // newline), inside the 1000-character gate with margin to spare.
-// Finisher re-verified the gram sum and character count before submit.
 const text = `Kitchen Santal, 100g Batch at 17% (inspired-by, not Le Labo's formula)
 Weigh into a 120ml glass bottle on a 0.1g scale:
 83.0g perfumer's ethanol (95%)
